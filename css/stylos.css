@@ -1,0 +1,198 @@
+@font-face {
+    font-family: Limelight-Regular;
+    src: url(../font/Limelight-Regular.ttf);
+}
+
+@font-face {
+    font-family: montserrat;
+    src: url(../font/Montserrat.ttf);
+}
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1,
+h2 {
+    font-family: "Limelight-Regular";
+    font-size: 30px;
+}
+
+p {
+
+    font-family: "montserrat";
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    font-family: "Limelight-Regular";
+    color: #000b20;
+}
+
+li {
+
+    list-style: none;
+}
+
+.encabezado {
+    background-color: #DBFF5E;
+    padding-block: 20px;
+    position: fixed;
+    width: 100%;
+}
+
+.navbar {
+    width: 100%;
+    text-align: center;
+}
+
+.navbar h2 {
+    color: #3d5400;
+}
+
+.nav-item li a:hover {
+    transition: .4s;
+    color: rgb(2, 43, 22);
+    background-color: aquamarine;
+    padding: 10px 20px;
+}
+
+.nav-item {
+    margin-top: 10px;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.nav-item a {
+    margin-inline: 30px;
+}
+
+/* hasta aqui css nav bar*/
+
+.container-section {
+    width: 100%;
+    background-color: #A4DD00;
+}
+
+.container-img {
+    width: 100%;
+    height: 500px;
+    background-image: url(../img/bosque.jpg);
+    background-repeat: no repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Limelight-Regular";
+
+}
+
+.container-img h2 {
+    color: #fff;
+    font-size: 60px;
+    width: 50%;
+    text-align: center;
+    border: 10px solid #fff;
+    text-shadow: 2px 6px rgb(48, 80, 0);
+    gap: 30px;
+
+
+}
+
+/*hasta aqui portada*/
+.section-cards {
+    width: 100%;
+    padding: 20px;
+    background-color: #FFFADC;
+}
+
+.section-cards h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #1c4804;
+}
+
+.container-cards {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    border-radius: 10px;
+
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    margin-right: 50px;
+    object-fit: cover;
+    object-position: center;
+    aspect-ratio: 1 / 1;
+
+
+}
+
+.card {
+    width: 300px;
+    background-color: #dcddd8;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border-radius: 4px;
+    padding: 10px;
+    transition: .3s;
+    height: 500px;
+}
+
+.section-preguntas {
+    width: 100%;
+    height: 200px;
+
+}
+
+.section-preguntas h2 {
+    margin-bottom: 30px;
+    text-align: center;
+
+}
+
+.preguntas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.preguntas details {
+    width: 400px;
+    height: 200px;
+}
+
+.preguntas summary {
+    background-color: #1c4804;
+    padding: 20px;
+    border-radius: 4px;
+    text-align: center;
+    color: #DBFF5E;
+}
+
+/* hasta aqui las preguntas */
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 400px;
+    width: 100%;
+}
